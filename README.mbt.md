@@ -15,7 +15,7 @@ MoonBit bindings for the [QuickJS](https://bellard.org/quickjs/) JavaScript engi
 Install:
 
 ```bash
-moon add justjavac/quickjs
+moon add unmbt/quickjs
 ```
 
 Evaluate JavaScript and handle errors:
@@ -52,6 +52,6 @@ test {
 }
 ```
 
-More examples live in [`examples/`](https://github.com/justjavac/moonbit-quickjs/tree/main/examples); the full reference is in [`README.md`](https://github.com/justjavac/moonbit-quickjs/blob/main/README.md).
+More examples live in [`examples/`](https://github.com/unmbt/moonbit-quickjs/tree/unmbt/release/examples); the full reference is in [`README.md`](https://github.com/unmbt/moonbit-quickjs/blob/unmbt/release/README.md).
 
 Only the native target is supported (`supported_targets = "+native"`). Destroy handles in `Value` → `Context` → `Runtime` order.
